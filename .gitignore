@@ -1,0 +1,31 @@
+.DS_Store
+__pycache__/
+*.pdf
+!coding-resource/*.pdf
+
+# Context Preservation System — session-specific runtime data
+.claude/context-snapshots/
+
+# D-1: Workflow runtime directories (generated during workflow execution)
+verification-logs/
+autopilot-logs/
+pacs-logs/
+review-logs/
+diagnosis-logs/
+translations/*
+!translations/glossary.yaml
+
+# TDD Guard toggle — personal workflow setting (not shared)
+.tdd-guard
+
+# Setup Hook logs — runtime diagnostics (regenerated on each run)
+.claude/hooks/*.log
+
+# StockSage-Local (자식 시스템) — 사용자 입력·민감 데이터 외부 노출 금지 (P1, P8, F5.3)
+.claude/dashboard-logs/
+state.yaml
+state.local.yaml
+*.state.yaml
+data/
+backup/
+prompt-runner/state.json
