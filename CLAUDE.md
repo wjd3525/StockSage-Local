@@ -134,7 +134,8 @@ AgenticWorkflow/
 │   ├── context-snapshots/           ← 런타임 (gitignored)
 │   └── skills/
 │       ├── workflow-generator/      (워크플로우 설계·생성)
-│       └── doctoral-writing/        (박사급 학술 글쓰기)
+│       ├── doctoral-writing/        (박사급 학술 글쓰기)
+│       └── notion/                  (Notion 워크스페이스 연동 — 페이지·DB·StockSage 내보내기)
 ├── translations/glossary.yaml       ← 번역 용어 사전
 ├── prompt/                          ← 프롬프트 자료
 └── coding-resource/                 ← 이론적 기반 자료
@@ -169,6 +170,7 @@ AgenticWorkflow/
 |----------------|------|--------|
 | "워크플로우 만들어줘", "자동화 파이프라인 설계" | `workflow-generator` | SKILL.md |
 | "논문 스타일로 써줘", "학술적 글쓰기" | `doctoral-writing` | SKILL.md |
+| "노션에 저장해줘", "노션 페이지 만들어줘", "노션 데이터베이스", "Notion 연동" | `notion` | SKILL.md |
 
 ## 설계 원칙
 
